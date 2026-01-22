@@ -1,0 +1,14 @@
+{
+  "base_url": "https://www.saucedemo.com",
+  "timeout": 10,
+  "browser": "chrome",
+  "valid_user": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "checkout_info": {
+    "firstname": "John",
+    "lastname": "Doe",
+    "zip": "70000"
+  }
+}
